@@ -1,0 +1,2 @@
+# PyCasaStudio
+Visualização de imagens
