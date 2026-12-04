@@ -1,1 +1,7 @@
 
+{
+    "version": "1.1.1.1",
+    "url": "https://github.com/weltonjbp/PyCasaStudio/releases/download/1.1.1.1/PyCasaStudio-Setup-1.1.1.1.exe",
+    "sha256": "0af5e2c2c6eb9d516a035ed1ec969568738fa8d706087d74b67063b2a422e1d0",
+    "changelog": "- Nova funcionalidade adicionada.\n- Correção de bugs de performance."
+}
