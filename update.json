@@ -1,7 +1,6 @@
-
 {
-    "version": "1.1.1.1",
-    "url": "https://github.com/weltonjbp/PyCasaStudio/releases/download/1.1.1.1/PyCasaStudio-Setup-1.1.1.1.exe",
-    "sha256": "0af5e2c2c6eb9d516a035ed1ec969568738fa8d706087d74b67063b2a422e1d0",
+    "version": "1.0.0.0",
+    "url": "https://github.com/weltonjbp/PyCasaStudio/releases/download/1.0.0.0/PyCasaStudio-Setup-1.0.0.exe",
+    "sha256": "73f856e498bb9280a41c459c77849ac4b5ae3500eaf32b66e9c74b24e6742667",
     "changelog": "- Nova funcionalidade adicionada.\n- Correção de bugs de performance."
 }
